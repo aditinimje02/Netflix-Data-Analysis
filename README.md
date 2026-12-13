@@ -23,11 +23,13 @@ It helps users explore Netflix movies and TV shows through interactive charts, v
 - Streamlit
 - Plotly
 
+## Live demo
+https://netflix-data-analysis-k8wv9bvrkqnhw8ruoda5yb.streamlit.app/
+
 ## ⚙️ How to Run the Project
 
 1. Clone the repository:
-   ```bash
-  [ git clone YOUR_GITHUB_REPOSITORY_URL](https://github.com/aditinimje02/Netflix-Data-Analysis)
+   ```bash   [ git clone YOUR_GITHUB_REPOSITORY_URL](https://github.com/aditinimje02/Netflix-Data-Analysis)
    ```
 
 2. Install the required libraries:
