@@ -23,14 +23,11 @@ It helps users explore Netflix movies and TV shows through interactive charts, v
 - Streamlit
 - Plotly
 
-## 📊 Dashboard Preview
-![Netflix Dashboard](dashboard.png)
-
 ## ⚙️ How to Run the Project
 
 1. Clone the repository:
    ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
+  [ git clone YOUR_GITHUB_REPOSITORY_URL](https://github.com/aditinimje02/Netflix-Data-Analysis)
    ```
 
 2. Install the required libraries:
